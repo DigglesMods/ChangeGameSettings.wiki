@@ -1,6 +1,7 @@
-#ChangeGameSettings
-##Deutsch
+# ChangeGameSettings
+## Deutsch
 Man kann Einstellungen an Spiel-Werten vornehmen:
+
 ### MAX_AGE 
 Verändert das Maximal-Alter der Wiggle.
 * Typ: int (Zahl)
@@ -26,8 +27,9 @@ Verändert das Maximal-Erfahrungs-Maximum der Wiggle. Achtung: Der Wert darf nic
 * Standard-Spiel-Wert: 2 (entspricht 200 im Spiel)
 * Wertebereich: 1-999
 
-##English
+## English
 Change some game settings:
+
 ### MAX_AGE 
 Changes the max age of the dwarfs
 * Type: int
